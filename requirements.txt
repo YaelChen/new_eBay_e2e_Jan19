@@ -1,0 +1,7 @@
+# Python >= 3.8 required
+
+pytest>=8.0.0
+playwright>=1.40.0
+pytest-playwright>=0.4.0
+pytest-html>=4.1.0
+allure-pytest>=2.13.0

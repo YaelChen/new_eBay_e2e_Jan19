@@ -1,0 +1,22 @@
+{
+  "login": {
+    "use_guest": true,
+    "email": "",
+    "password": "",
+    "note": "Leave email/password empty for guest mode"
+  },
+  "test_scenarios": [
+    {
+      "test_name": "Shoes under $100",
+      "search_term": "running shoes",
+      "max_price": 100,
+      "items_limit": 5
+    },
+    {
+      "test_name": "Headphones under $50",
+      "search_term": "wireless headphones",
+      "max_price": 50,
+      "items_limit": 3
+    }
+  ]
+}
