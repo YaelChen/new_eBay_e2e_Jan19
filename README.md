@@ -82,7 +82,7 @@ ebay-e2e-tests/
 
 1. **Clone the repository:**
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/YaelChen/new_eBay_e2e_Jan19.git>
 cd ebay-e2e-tests
 ```
 
